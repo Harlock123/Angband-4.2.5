@@ -1,0 +1,38 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+autom4te.cache/
+Makefile.in
+config.h
+config.log
+config.status
+stamp-h1
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.claude/
+
+# Build directories
+build/
+dist/
+*.dSYM/
+
+# Other
+*.bak
+*.orig
